@@ -1,0 +1,85 @@
+:root {
+    --color-1: #9db22c;
+    --color-2: #65720b;
+    --color-3: #323e05;
+    --color-4: #2128047a;
+    --color-5: #151f038d;
+    --color-6: #0a0f02;
+}
+
+@font-face {
+    font-family: "EmotionEngine";
+    src: url(assets/EmotionEngine-8ynA.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header .ps2-header {
+    background: black;
+    font-family: "EmotionEngine";
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ps2-header p {
+    padding: 0 1%;
+    font-size: 6em;
+}
+
+header {
+    width: 100%;
+}
+
+header img {
+    height: 10vh;
+}
+
+body {
+    background-image: url("assets/c831460ae1196453bb728464584709cd.jpg");
+    background-size: cover;
+}
+
+.bebas-neue-regular {
+    color: #dbdada;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main {
+    font-size: 2em;
+    display: flex;
+    flex-direction: column;
+}
+
+section {
+    display: flex;
+    gap: 30%;
+    align-self: auto;
+}
+
+section,
+article {
+    background-color: var(--color-5);
+    border-radius: 15px;
+}
+
+h1 {
+    align-self: center;
+}
+
+h3 {
+    align-self: end;
+}
+
+article {
+    align-self: end;
+}
